@@ -11,7 +11,7 @@
 ```
 docs/ai-workflow/
 ├─ README.md        파일 링크 · 진행 상태 · 다음 단계 · 검증 기준 (이 문서)
-├─ prompts/         단계별 실제 입력 프롬프트 원문 (00~11)
+├─ prompts/         단계별 실제 입력 프롬프트 원문 (00~12)
 ├─ reports/         단계별 결과 · 근거 · 미해결 사항 · 승인 상태 (prompts와 같은 번호)
 └─ evidence/        검증 스크린샷 및 테스트 근거
 ```
@@ -32,6 +32,7 @@ docs/ai-workflow/
 | 09 | 구현 3 (08 계획 S1~S4) | [prompts/09](prompts/09-implementation-3.md) | [reports/09](reports/09-implementation-3.md) | ✅ 승인 | 2026-12-10 | 2026-12-10: Figma 변수 53개 추가, app/ 경고 77→0, 화면 변화 0, 세로 안내·감정 유지·포커스선. V1~V9 통과. 백업 `backup/09-before/` |
 | 10 | 구현 점검·실행·기본 테스트 | [prompts/10](prompts/10-build-and-test.md) | [reports/10](reports/10-build-and-test.md) | ✅ 승인 | 2026-12-10 | 2026-12-10: 승인 범위는 이미 구현됨, 코드 변경 없음. check·build 통과, 기본 테스트 29/29, 콘솔 오류 0. 실행 주소 http://localhost:5173 |
 | 11 | 결정 2건 · % 규칙 수정 · GitHub 안내 | [prompts/11](prompts/11-decisions-and-lint.md) | [reports/11](reports/11-decisions-and-lint.md) | ⬜ 대기 | | 2026-12-10: 활기찬·생기있는 둘 다 사용, 기억으로 저장하기 → 신청(둘 다 이미 구현). 검사 규칙 수정, check·build 통과. 백업 `backup/11-before/` |
+| 12 | git 생성 · GitHub 연결 | [prompts/12](prompts/12-github.md) | [reports/12](reports/12-github.md) | ⬜ 대기 | | 2026-12-10: https://github.com/anhoney33-art/SENSORY-ARCHIVE 에 첫 커밋 `399aec2` 업로드. `backup/` 제외. 공개 범위 확인 필요 |
 
 승인 표기: ⬜ 대기 · ✅ 승인 · 🔁 수정 후 재요청 · ❌ 반려
 
