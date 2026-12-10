@@ -1,0 +1,89 @@
+/* Button — 모든 값은 src/tokens/tokens.css의 Semantic 토큰만 참조합니다. */
+
+.gk-button {
+  /* 구조 (세 종류 공통) */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-gap-tight);
+  height: var(--size-button-m);
+  padding-block: var(--space-inset-button-y);
+  padding-inline: var(--space-inset-button-x);
+  box-sizing: border-box;
+  border-radius: var(--radius-pill);
+  border-style: solid;
+  border-width: var(--border-width-default);
+  cursor: pointer;
+
+  /* 글자 */
+  font-family: var(--type-family-base);
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line-height);
+  font-weight: var(--type-body-weight);
+  letter-spacing: var(--type-letter-spacing-base);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+/* Size */
+.gk-button[data-size='L'] {
+  height: var(--size-button-l);
+}
+
+/* Align */
+.gk-button[data-align='Left'] {
+  justify-content: flex-start;
+}
+
+/* Type */
+.gk-button[data-type='Main'] {
+  background-color: var(--color-surface-glass-light);
+  border-color: var(--color-border-glass);
+}
+.gk-button[data-type='Outlined'] {
+  background-color: transparent;
+  border-color: var(--color-border-glass);
+}
+
+/* Selected = false — 면과 테두리 없음 (모든 Type 공통) */
+.gk-button[data-selected='false'] {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+/* State — Pressed (눌렀을 때 + 고정 표시) */
+.gk-button[data-type='Main'][data-selected='true']:active:not(:disabled),
+.gk-button[data-type='Main'][data-selected='true'][data-state='Pressed'] {
+  background-color: var(--color-surface-glass-light-pressed);
+}
+.gk-button[data-type='Outlined']:active:not(:disabled),
+.gk-button[data-type='Outlined'][data-state='Pressed'],
+.gk-button[data-selected='false']:active:not(:disabled),
+.gk-button[data-selected='false'][data-state='Pressed'] {
+  background-color: var(--color-surface-glass-light);
+}
+
+/* State — Disabled */
+.gk-button:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+/* Icon */
+.gk-button__icon {
+  display: inline-flex;
+  flex: none;
+  width: var(--size-icon-md);
+  height: var(--size-icon-md);
+  color: var(--color-icon-primary);
+}
+.gk-button__icon > svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* 키보드 포커스 */
+.gk-button:focus-visible {
+  outline: var(--border-width-selected) solid var(--color-border-glass);
+  outline-offset: var(--border-width-selected);
+}

@@ -1,0 +1,108 @@
+/* 감각 변환 결과 화면 — 색·간격·모서리·글자는 Semantic 토큰만 씁니다.
+   토큰이 없는 값은 화면 크기, 배경 사진 속 액자 위치, 시트 폭뿐이며 각 줄에 이유를 적었습니다. */
+
+body {
+  margin: 0;
+  font-family: var(--type-family-base);
+  letter-spacing: var(--type-letter-spacing-base);
+  color: var(--color-text-primary);
+  word-break: keep-all; /* 한글 낱말 중간에서 줄이 바뀌지 않게 */
+}
+
+.sr-screen {
+  position: relative;
+  width: 1210px;  /* 11인치 iPad Pro 가로 (DESIGN.md Layout & Spacing) */
+  height: 834px;
+  overflow: hidden;
+  background: url('assets/result-bg.jpg') center / cover no-repeat; /* 시트 뒤 밝기를 보통 밝기 이하로 낮춘 갤러리 벽 */
+}
+
+/* 결과 이미지 — 배경 사진 속 빈 액자 안에 놓입니다 (좌표는 사진의 액자 위치) */
+.sr-result-image {
+  position: absolute;
+  left: 230px;
+  top: 101px;
+  width: 366px;
+  height: 484px;
+  object-fit: cover;
+}
+
+/* 유리 패널 (DESIGN.md Elevation & Depth) */
+.sr-sheet {
+  position: absolute;
+  top: var(--space-margin-screen-top);
+  right: var(--space-margin-screen-x);
+  width: 490px; /* 사진 등록 화면의 시트와 같은 폭 */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-content);
+  padding: var(--space-inset-panel);
+  background: var(--color-surface-glass-dark);
+  backdrop-filter: blur(var(--effect-blur-glass));
+  border: var(--border-width-default) solid var(--color-border-glass);
+  border-radius: var(--radius-panel);
+}
+
+.sr-header,
+.sr-section,
+.sr-notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-tight);
+  margin: 0;
+}
+
+.sr-header {
+  text-align: center;
+}
+
+.sr-note {
+  display: flex;
+  flex-direction: column;
+}
+
+.sr-note dd {
+  margin: 0;
+}
+
+/* 글자 (DESIGN.md Typography) */
+.sr-title {
+  margin: 0;
+  font-size: var(--type-title-size);
+  line-height: var(--type-title-line-height);
+  font-weight: var(--type-title-weight);
+}
+
+.sr-body {
+  margin: 0;
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line-height);
+  font-weight: var(--type-body-weight);
+}
+
+.sr-label {
+  margin: 0;
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-line-height);
+  font-weight: var(--type-label-weight);
+}
+
+/* 분위기 — 감정 색 (DESIGN.md Colors) */
+.sr-mood {
+  display: flex;
+  align-items: center;
+  gap: var(--space-gap-tight);
+}
+
+.sr-mood-dot {
+  width: 1em;
+  height: 1em;
+  border-radius: var(--radius-pill);
+  background: var(--color-emotion-warm);
+}
+
+/* CTA는 시트 안에서 시트 폭에 꽉 채웁니다 (DESIGN.md Layout & Spacing) */
+.layout-fill {
+  width: 100%;
+}

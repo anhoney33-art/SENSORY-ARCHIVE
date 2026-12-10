@@ -1,0 +1,4 @@
+# 줄바꿈을 LF로 통일 (Windows에서 CRLF로 바뀌어 차이가 생기지 않게)
+* text=auto eol=lf
+*.png binary
+*.jpg binary

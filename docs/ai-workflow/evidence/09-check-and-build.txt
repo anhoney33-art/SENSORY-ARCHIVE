@@ -1,0 +1,24 @@
+> npm run check
+
+> gamgak-ui@0.1.0 check
+> npm run typecheck && npm run lint:tokens
+
+
+> gamgak-ui@0.1.0 typecheck
+> tsc --noEmit
+
+
+> gamgak-ui@0.1.0 lint:tokens
+> node scripts/check-hardcoded.mjs
+
+src/components: 검사 통과 (20개 파일)
+app: 경고 0건 (10개 파일, 실패로 치지 않음)
+
+exit 0
+> npm run app:build
+
+> gamgak-ui@0.1.0 app:build
+> esbuild app/main.tsx --bundle --minify --sourcemap --jsx=automatic --loader:.png=file --loader:.jpg=file --loader:.svg=file --asset-names=[name]-[hash] --public-path=dist --outdir=app/dist
+
+
+exit 0

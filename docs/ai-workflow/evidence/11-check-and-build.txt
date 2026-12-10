@@ -1,0 +1,28 @@
+> npm run check
+
+> gamgak-ui@0.1.0 check
+> npm run typecheck && npm run lint:tokens
+
+
+> gamgak-ui@0.1.0 typecheck
+> tsc --noEmit
+
+
+> gamgak-ui@0.1.0 lint:tokens
+> node scripts/check-hardcoded.mjs
+
+src/components: 검사 통과 (20개 파일)
+app: 경고 0건 (10개 파일, 실패로 치지 않음)
+
+exit 0
+> npm run app:build
+
+> gamgak-ui@0.1.0 app:build
+> esbuild app/main.tsx --bundle --minify --sourcemap --jsx=automatic --loader:.png=file --loader:.jpg=file --loader:.svg=file --asset-names=[name]-[hash] --public-path=dist --outdir=app/dist
+
+
+exit 0
+
+> 규칙 자체 시험 (app/__lint-selftest.css 임시 파일, 확인 후 삭제)
+경고: :1 opacity: 42%;  / :2 margin: -4px; / :3 calc(100% - 12px) 의 12px
+통과(안 걸림): left: 50%; width: 100%; / 여러 줄 주석 안 25%·9.52% / url(https://…) / var(--space-12)

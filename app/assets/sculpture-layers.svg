@@ -1,0 +1,32 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="440.3" height="240.5" viewBox="0 0 440.3 240.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Original sculpture &#194;&#183; adapted">
+<path id="Vector" opacity="0.24" d="M208.125 220.058C260.591 220.058 303.122 216.289 303.122 211.64C303.122 206.991 260.591 203.223 208.125 203.223C155.659 203.223 113.128 206.991 113.128 211.64C113.128 216.289 155.659 220.058 208.125 220.058Z" fill="#171B24"/>
+<path id="Vector_2" d="M115.533 168.35C61.4207 129.87 121.546 57.7199 182.873 73.3524C245.403 85.3774 249.011 151.515 196.101 183.982C166.038 208.032 137.178 189.995 115.533 168.35Z" fill="url(#paint0_radial_0_91)" stroke-width="0.7215" stroke="#E8D3BD" stroke-opacity="0.65"/>
+<path id="Vector_3" d="M144.392 140.692C105.912 90.1874 162.429 28.8599 215.339 52.9099C274.262 76.9599 291.097 132.275 238.187 171.957C197.302 197.21 169.644 169.552 144.392 140.692Z" fill="url(#paint1_radial_0_91)" stroke-width="0.7215" stroke="#C7C9CC" stroke-opacity="0.65"/>
+<path id="Vector_4" d="M193.696 84.1751C164.836 33.6701 229.771 6.01263 271.858 42.0876C316.351 80.5676 292.301 131.073 246.606 133.478C215.341 134.68 206.923 108.225 193.696 84.1751Z" fill="url(#paint2_radial_0_91)" stroke-width="0.7215" stroke="#E8F0CF" stroke-opacity="0.65"/>
+<g id="Group" opacity="0.75">
+<path id="Vector_5" d="M274.262 57.72L318.755 36.075" stroke-width="0.84175" stroke="#DFDEE8" stroke-opacity="0.8"/>
+<path id="Vector_6" d="M249.01 129.87L318.755 126.262" stroke-width="0.84175" stroke="#DFDEE8" stroke-opacity="0.8"/>
+<path id="Vector_7" d="M174.455 181.577L318.755 199.615" stroke-width="0.84175" stroke="#DFDEE8" stroke-opacity="0.8"/>
+</g>
+<g id="Group_2" opacity="0.75">
+<path id="Vector_8" d="M274.262 60.125C275.59 60.125 276.667 59.0482 276.667 57.72C276.667 56.3918 275.59 55.315 274.262 55.315C272.933 55.315 271.857 56.3918 271.857 57.72C271.857 59.0482 272.933 60.125 274.262 60.125Z" fill="#DFDEE8" fill-opacity="0.8"/>
+<path id="Vector_9" d="M249.009 132.275C250.337 132.275 251.414 131.198 251.414 129.87C251.414 128.542 250.337 127.465 249.009 127.465C247.681 127.465 246.604 128.542 246.604 129.87C246.604 131.198 247.681 132.275 249.009 132.275Z" fill="#DFDEE8" fill-opacity="0.8"/>
+<path id="Vector_10" d="M174.454 183.983C175.782 183.983 176.859 182.906 176.859 181.578C176.859 180.249 175.782 179.173 174.454 179.173C173.126 179.173 172.049 180.249 172.049 181.578C172.049 182.906 173.126 183.983 174.454 183.983Z" fill="#DFDEE8" fill-opacity="0.8"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_91" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(163.732 133.3) scale(69.2751 62.1303)">
+<stop stop-color="#E8D3BD" stop-opacity="0.96"/>
+<stop offset="1" stop-color="#B8A18D" stop-opacity="0.55"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_91" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200.859 114.692) scale(69.1423 67.1702)">
+<stop stop-color="#C7C9CC" stop-opacity="0.96"/>
+<stop offset="1" stop-color="#C7C9CC" stop-opacity="0.55"/>
+</radialGradient>
+<radialGradient id="paint2_radial_0_91" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(241.003 79.6038) scale(54.4678 53.9134)">
+<stop stop-color="#E8F0CF" stop-opacity="0.96"/>
+<stop offset="1" stop-color="#B4C79E" stop-opacity="0.55"/>
+</radialGradient>
+</defs>
+</svg>

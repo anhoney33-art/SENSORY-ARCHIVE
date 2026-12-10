@@ -1,0 +1,101 @@
+> npm run check
+
+> gamgak-ui@0.1.0 check
+> npm run typecheck && npm run lint:tokens
+
+
+> gamgak-ui@0.1.0 typecheck
+> tsc --noEmit
+
+
+> gamgak-ui@0.1.0 lint:tokens
+> node scripts/check-hardcoded.mjs
+
+src/components: 검사 통과 (20개 파일)
+경고: app\app.css:11 [숫자+단위 직접 값] --app-stage-width: 1210px;
+경고: app\app.css:12 [숫자+단위 직접 값] --app-stage-height: 834px;
+경고: app\app.css:27 [숫자+단위 직접 값] --app-type-complete-title: 32px;
+경고: app\app.css:28 [숫자+단위 직접 값] --app-type-popup-intro: 17px;
+경고: app\app.css:29 [숫자+단위 직접 값] --app-type-popup-term: 16px;
+경고: app\app.css:30 [숫자+단위 직접 값] --app-type-ingredient-name: 16px;
+경고: app\app.css:31 [숫자+단위 직접 값] --app-type-ingredient-desc: 13px;
+경고: app\app.css:32 [숫자+단위 직접 값] --app-type-interp-ing: 12px;
+경고: app\app.css:53 [숫자+단위 직접 값] width: 1px;
+경고: app\app.css:54 [숫자+단위 직접 값] height: 1px;
+경고: app\app.css:234 [숫자+단위 직접 값] padding: var(--space-gap-content) 44px;
+경고: app\app.css:273 [숫자+단위 직접 값] top: 694px;
+경고: app\app.css:308 [숫자+단위 직접 값] .register__frame { left: 0; top: 0; width: 1210px; height: 834px; }
+경고: app\app.css:309 [숫자+단위 직접 값] .register__wall { left: 161.57px; top: -13.48px; width: 1256.6px; height: 865.5px; opacity: 0; }
+경고: app\app.css:310 [숫자+단위 직접 값] .register__photo { left: 400.5px; top: 96.26px; width: 379.6px; height: 502.7px; opacity: 0; overflow: hidden; pointer-events: none; }
+경고: app\app.css:313 [숫자+단위 직접 값] .register[data-placed='true'] .register__frame { left: -511.05px; top: -93.9px; width: 1754.5px; height: 1209.3px; }
+경고: app\app.css:314 [숫자+단위 직접 값] .register[data-placed='true'] .register__wall { left: -140px; top: 0.31px; width: 1420px; height: 978px; opacity: 1; }
+경고: app\app.css:315 [숫자+단위 직접 값] .register[data-placed='true'] .register__photo { left: 130px; top: 124.31px; width: 429px; height: 568px; opacity: 1; }
+경고: app\app.css:330 [rgb/hsl 직접 값] box-shadow: inset -4.582px 4.582px 4.582px rgb(0 0 0 / 0.25);
+경고: app\app.css:330 [숫자+단위 직접 값] box-shadow: inset -4.582px 4.582px 4.582px rgb(0 0 0 / 0.25);
+경고: app\app.css:334 [숫자+단위 직접 값] left: 1250px;
+경고: app\app.css:337 [숫자+단위 직접 값] width: 476px;
+경고: app\app.css:347 [숫자+단위 직접 값] left: calc(50% + 69px);
+경고: app\app.css:362 [숫자+단위 직접 값] left: 400px;
+경고: app\app.css:363 [숫자+단위 직접 값] top: 268px;
+경고: app\app.css:364 [숫자+단위 직접 값] width: 410px;
+경고: app\app.css:371 [숫자+단위 직접 값] .make[data-phase='interpreting'] .make__panel { top: 244px; opacity: 1; }
+경고: app\app.css:373 [숫자+단위 직접 값] top: 244px;
+경고: app\app.css:378 [숫자+단위 직접 값] .make__loading { display: block; width: 198px; height: 139px; object-fit: cover; }
+경고: app\app.css:390 [숫자+단위 직접 값] top: 874px;
+경고: app\app.css:391 [숫자+단위 직접 값] width: 1090px;
+경고: app\app.css:392 [숫자+단위 직접 값] height: 760px;
+경고: app\app.css:424 [숫자+단위 직접 값] height: 200px;
+경고: app\app.css:435 [숫자+단위 직접 값] width: 645px;
+경고: app\app.css:468 [숫자+단위 직접 값] .carousel__dots { display: flex; justify-content: center; gap: 8px; }
+경고: app\app.css:496 [숫자+단위 직접 값] height: 292px;
+경고: app\app.css:501 [숫자+단위 직접 값] left: 90.83px;
+경고: app\app.css:502 [숫자+단위 직접 값] top: 82.5px;
+경고: app\app.css:503 [숫자+단위 직접 값] width: 413.33px;
+경고: app\app.css:504 [숫자+단위 직접 값] height: 3px;
+경고: app\app.css:521 [숫자+단위 직접 값] .composition__circle { position: relative; display: block; width: 168px; height: 168px; }
+경고: app\app.css:529 [숫자+단위 직접 값] .interpretation__figure { position: absolute; left: 0; top: 0; width: 100%; height: 222px; }
+경고: app\app.css:530 [숫자+단위 직접 값] .interpretation__sculpture { position: absolute; left: 12px; top: -7px; display: block; }
+경고: app\app.css:533 [숫자+단위 직접 값] left: 400px;
+경고: app\app.css:537 [숫자+단위 직접 값] .interpretation__label[data-note='fresh'] { top: 24px; color: var(--color-scent-note-fresh); }
+경고: app\app.css:538 [숫자+단위 직접 값] .interpretation__label[data-note='cozy'] { top: 97px; color: var(--color-scent-note-cozy); }
+경고: app\app.css:539 [숫자+단위 직접 값] .interpretation__label[data-note='calm'] { top: 169px; color: var(--color-scent-note-calm); }
+경고: app\app.css:542 [숫자+단위 직접 값] line-height: 21px;
+경고: app\app.css:547 [숫자+단위 직접 값] line-height: 18px;
+경고: app\app.css:554 [숫자+단위 직접 값] top: 233px;
+경고: app\app.css:557 [숫자+단위 직접 값] gap: 12px;
+경고: app\app.css:564 [숫자+단위 직접 값] padding: 14px 12px 16px;
+경고: app\app.css:565 [숫자+단위 직접 값] border-radius: 12px;
+경고: app\app.css:574 [숫자+단위 직접 값] gap: 6px;
+경고: app\app.css:579 [숫자+단위 직접 값] .ingredient-group__list { display: flex; flex-direction: column; gap: 8px; }
+경고: app\app.css:582 [숫자+단위 직접 값] line-height: 24px;
+경고: app\app.css:588 [숫자+단위 직접 값] .interpretation__story { position: absolute; left: 0; top: 410px; width: 100%; }
+경고: app\app.css:593 [숫자+단위 직접 값] left: 1250px;
+경고: app\app.css:595 [숫자+단위 직접 값] width: 545px;
+경고: app\app.css:596 [숫자+단위 직접 값] height: 760px;
+경고: app\app.css:609 [숫자+단위 직접 값] left: 605px;
+경고: app\app.css:614 [숫자+단위 직접 값] .request[data-phase='complete'] .request__panel { left: 605px; }
+경고: app\app.css:704 [숫자+단위 직접 값] --gk-input-label-column: 64px;
+경고: app\app.css:721 [숫자+단위 직접 값] width: 88px;
+경고: app\app.css:722 [숫자+단위 직접 값] height: 88px;
+경고: app\app.css:753 [숫자+단위 직접 값] left: 325px;
+경고: app\app.css:754 [숫자+단위 직접 값] top: 142px;
+경고: app\app.css:756 [숫자+단위 직접 값] width: 560px;
+경고: app\app.css:759 [숫자+단위 직접 값] gap: 24px;
+경고: app\app.css:760 [숫자+단위 직접 값] padding: 36px 40px;
+경고: app\app.css:783 [숫자+단위 직접 값] .popup__items { display: flex; flex-direction: column; gap: 18px; }
+경고: app\app.css:784 [숫자+단위 직접 값] .popup__items > div { display: flex; flex-direction: column; gap: 4px; }
+경고: app\app.css:807 [숫자+단위 직접 값] .hotspot--arch { left: 164px; top: 182px; width: 228px; height: 318px; border-radius: 114px 114px 0 0; }
+경고: app\app.css:808 [숫자+단위 직접 값] .hotspot--wall { left: 632px; top: 122px; width: 578px; height: 310px; }
+경고: app\app.css:843 [숫자+단위 직접 값] left: calc(100% + 40px);
+경고: app\app.css:845 [숫자+단위 직접 값] width: 476px;
+경고: app\app.css:855 [숫자+단위 직접 값] left: calc(50% + 69px);
+app: 경고 77건 (10개 파일, 실패로 치지 않음)
+
+exit 0
+> npm run app:build
+
+> gamgak-ui@0.1.0 app:build
+> esbuild app/main.tsx --bundle --minify --sourcemap --jsx=automatic --loader:.png=file --loader:.jpg=file --loader:.svg=file --asset-names=[name]-[hash] --public-path=dist --outdir=app/dist
+
+
+exit 0

@@ -1,0 +1,17 @@
+﻿# lint:tokens 수동 재현 (Node 미설치로 scripts/check-hardcoded.mjs와 같은 정규식을 PowerShell로 실행)
+# 실행일: 2026-12-10
+
+== src/components ==
+검사 통과 (4개 파일)
+
+== preview/result.css (참고) ==
+result.css:14 [숫자+단위 직접 값] width: 1210px;  /* 11인치 iPad Pro 가로 (DESIGN.md Layout & Spacing) */
+result.css:15 [숫자+단위 직접 값] height: 834px;
+result.css:23 [숫자+단위 직접 값] left: 230px;
+result.css:24 [숫자+단위 직접 값] top: 101px;
+result.css:25 [숫자+단위 직접 값] width: 366px;
+result.css:26 [숫자+단위 직접 값] height: 484px;
+result.css:35 [숫자+단위 직접 값] width: 490px; /* 사진 등록 화면의 시트와 같은 폭 */
+result.css:99 [숫자+단위 직접 값] width: 1em;
+result.css:100 [숫자+단위 직접 값] height: 1em;
+문제 9 건

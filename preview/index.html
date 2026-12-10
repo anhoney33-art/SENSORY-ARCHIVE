@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>감각 컴포넌트 preview</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
+<link rel="stylesheet" href="preview.css">
+<style>
+  /* 미리보기 전용 배경 — 컴포넌트 코드가 아님 */
+  body { margin: 0; min-height: 100vh; background: linear-gradient(135deg, var(--ref-color-gray-400), var(--ref-color-charcoal-900)); font-family: var(--type-family-base); color: var(--color-text-primary); }
+  .pv { display: flex; flex-wrap: wrap; gap: var(--space-gap-section); padding: var(--space-margin-screen-top) var(--space-margin-screen-x); }
+  .pv-panel { background: var(--color-surface-glass-dark); backdrop-filter: blur(var(--effect-blur-glass)); border-radius: var(--radius-panel); padding: var(--space-inset-panel); }
+  .pv-col { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-gap-tight); }
+  .pv h2 { margin: 0 0 var(--space-gap-content); font-size: var(--type-title-size); line-height: var(--type-title-line-height); font-weight: var(--type-title-weight); }
+  .pv-grid { display: grid; grid-template-columns: auto repeat(3, auto); gap: var(--space-gap-tight) var(--space-gap-content); align-items: center; }
+  .pv-row { display: flex; gap: var(--space-gap-content); }
+  .pv-form { align-items: stretch; width: 495px; --gk-input-label-column: 64px; }
+  .pv-head { font-size: var(--type-label-size); line-height: var(--type-label-line-height); }
+</style></head>
+<body><div id="root"></div><script src="preview.js"></script></body></html>

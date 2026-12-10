@@ -1,0 +1,71 @@
+/* 체크박스 — 모든 값은 src/tokens/tokens.css의 Semantic 토큰만 참조합니다. */
+
+.gk-checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-gap-tight);
+}
+
+.gk-checkbox__hit {
+  position: relative;
+  display: inline-flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  align-items: center;
+  gap: var(--space-gap-tight);
+  cursor: pointer;
+}
+
+/* 네이티브 체크박스는 보이지 않게 두고(키보드·낭독기용) 상자를 대신 그립니다 */
+.gk-checkbox__input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* 상자 27 = 글줄 높이 */
+.gk-checkbox__box {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--type-label-line-height);
+  height: var(--type-label-line-height);
+  box-sizing: border-box;
+  border: var(--border-width-default) solid var(--color-border-glass);
+  border-radius: var(--radius-control);
+  background-color: var(--color-surface-glass-light);
+  color: var(--color-icon-primary);
+}
+
+/* 체크 표시 17 = 상자 27 − 위아래 5 */
+.gk-checkbox__box > svg {
+  width: calc(var(--type-label-line-height) - var(--space-gap-tight));
+  height: calc(var(--type-label-line-height) - var(--space-gap-tight));
+}
+
+.gk-checkbox__label,
+.gk-checkbox__after {
+  font-family: var(--type-family-base);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-line-height);
+  font-weight: var(--type-label-weight);
+  letter-spacing: var(--type-letter-spacing-base);
+  color: var(--color-text-secondary);
+}
+
+.gk-checkbox__label {
+  min-width: 0;
+}
+
+.gk-checkbox__after {
+  flex: none;
+}
+
+/* 키보드 포커스 — 상자에 외곽선 */
+.gk-checkbox__input:focus-visible + .gk-checkbox__box {
+  outline: var(--border-width-selected) solid var(--color-border-glass);
+  outline-offset: var(--border-width-selected);
+}

@@ -1,0 +1,52 @@
+/* Menu Button — 모든 값은 src/tokens/tokens.css의 Semantic 토큰만 참조합니다. */
+
+.gk-menu-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-gap-tight);
+  /* 높이 80 = 안쪽 여백 25 × 2 + 글줄 30 (Figma와 같음). 아이콘 35는 위아래 여백 안으로 조금 들어갑니다. */
+  height: calc(var(--space-inset-panel) * 2 + var(--type-body-line-height));
+  padding-block: 0;
+  padding-inline: var(--space-inset-panel);
+  box-sizing: border-box;
+  border-radius: var(--radius-pill);
+  border: var(--border-width-default) solid var(--color-border-glass);
+  background-color: var(--color-surface-glass-dark);
+  backdrop-filter: blur(var(--effect-blur-glass));
+  -webkit-backdrop-filter: blur(var(--effect-blur-glass));
+  cursor: pointer;
+  text-decoration: none;
+
+  /* 글자 */
+  font-family: var(--type-family-base);
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line-height);
+  font-weight: var(--type-body-weight);
+  letter-spacing: var(--type-letter-spacing-base);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+/* 누르는 동안 — 패널 면 위에 glass-light를 한 겹 더 얹어 조금 밝게 */
+.gk-menu-button:active {
+  background-image: linear-gradient(var(--color-surface-glass-light), var(--color-surface-glass-light));
+}
+
+/* Icon */
+.gk-menu-button__icon {
+  display: inline-flex;
+  flex: none;
+  width: var(--size-icon-md);
+  height: var(--size-icon-md);
+  color: var(--color-icon-primary);
+}
+.gk-menu-button__icon > svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* 키보드 포커스 */
+.gk-menu-button:focus-visible {
+  outline: var(--border-width-selected) solid var(--color-border-glass);
+  outline-offset: var(--border-width-selected);
+}

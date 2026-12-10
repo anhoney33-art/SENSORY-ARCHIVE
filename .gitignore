@@ -1,0 +1,25 @@
+# 설치 파일 — npm install로 다시 받음
+node_modules/
+
+# 빌드 결과 — npm run app:build로 다시 만듦
+app/dist/
+preview/*.bundle.js
+preview/*.bundle.css
+
+# 고치기 전 원본 보관 (사용자 결정: 저장소에 올리지 않음, 2026-12-10)
+backup/
+
+# 작업 중 임시 스크린샷 (필요한 것은 docs/ai-workflow/evidence/에 복사돼 있음)
+Claude outputs/
+
+# 비밀 값·로컬 설정
+.env
+.env.*
+*.local
+.claude/settings.local.json
+
+# 운영체제·편집기 파일
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

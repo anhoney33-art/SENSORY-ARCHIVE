@@ -1,0 +1,36 @@
+﻿# npm run check / app:build — 2026-12-10 16:21 · Node v26.15.0
+
+
+> gamgak-ui@0.1.0 check
+> npm run typecheck && npm run lint:tokens
+
+
+> gamgak-ui@0.1.0 typecheck
+> tsc --noEmit
+
+
+> gamgak-ui@0.1.0 lint:tokens
+> node scripts/check-hardcoded.mjs
+
+검사 통과 (20개 파일)
+
+
+> gamgak-ui@0.1.0 app:build
+> esbuild app/main.tsx --bundle --minify --sourcemap --jsx=automatic --loader:.png=file --loader:.svg=file --asset-names=[name]-[hash] --public-path=dist --outdir=app/dist
+
+npm.cmd : 
+At line:1 char:507
++ ... e-Object -Variable chk | Out-Null; npm.cmd run app:build *>&1 | Out-S ...
++                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  app\dist\photo-cat-3IBMCNST.png          2.4mb
+  app\dist\gallery-wall-PITNUCG3.png       2.2mb
+  app\dist\make-bg-ZDAUULGS.png            1.8mb
+  app\dist\result-bg-A4BKF3VQ.png          1.8mb
+  app\dist\request-bg-dimmed-IW7C7P3V.png  1.3mb
+  ...and 33 more output files...
+
+Done in 42ms
+

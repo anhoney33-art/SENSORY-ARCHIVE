@@ -1,0 +1,26 @@
+{
+  "name": "gamgak-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint:tokens": "node scripts/check-hardcoded.mjs",
+    "check": "npm run typecheck && npm run lint:tokens",
+    "app:build": "esbuild app/main.tsx --bundle --minify --sourcemap --jsx=automatic --loader:.png=file --loader:.jpg=file --loader:.svg=file --asset-names=[name]-[hash] --public-path=dist --outdir=app/dist",
+    "app:serve": "esbuild app/main.tsx --bundle --sourcemap --jsx=automatic --loader:.png=file --loader:.jpg=file --loader:.svg=file --asset-names=[name]-[hash] --public-path=dist --outdir=app/dist --servedir=app --serve=5173"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "esbuild": "^0.28.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.3"
+  }
+}
