@@ -53,3 +53,9 @@ https://github.com/anhoney33-art/SENSORY-ARCHIVE
 ```text
 창이 안 보여
 ```
+
+## 프롬프트 8 (공개 범위 질문에 대한 답)
+
+```text
+비공개로 바꿀게
+```

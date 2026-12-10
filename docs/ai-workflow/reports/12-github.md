@@ -38,7 +38,7 @@
 ## 미해결 사항
 
 - ✅ 업로드 완료 (2026-12-10). 이 12 기록은 두 번째 커밋으로 이어서 올림
-- ⏳ 저장소 공개 범위: 로그인 없이 주소 조회가 되어 **공개(Public)** 저장소로 보임. 공개라면 `docs/ai-workflow/`의 Figma 파일 키와 작업 기록이 누구에게나 보입니다. 비공개로 바꾸려면 GitHub 저장소 Settings → General → Danger Zone → Change visibility.
+- ⏳ 저장소 공개 범위 — **사용자가 비공개로 바꾸기로 함**(2026-12-10, 직접 변경). 바뀐 뒤 로그인 없는 조회가 막히는지 확인 예정. 기존 메모: 로그인 없이 주소 조회가 되어 **공개(Public)** 저장소로 보임. 공개라면 `docs/ai-workflow/`의 Figma 파일 키와 작업 기록이 누구에게나 보입니다. 비공개로 바꾸려면 GitHub 저장소 Settings → General → Danger Zone → Change visibility.
 - 이후 변경은 `git add` → `git commit` → `git push`로 이어서 기록
 
 ## 승인 상태
